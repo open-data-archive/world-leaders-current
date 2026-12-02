@@ -2,7 +2,7 @@
 
 > All chancellors across ASEAN + G20
 >
-> Last updated: 2026-12-01
+> Last updated: 2026-12-02
 
 ## All Chancellors
 
