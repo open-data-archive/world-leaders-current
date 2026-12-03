@@ -2,7 +2,7 @@
 
 > All prime ministers across ASEAN + G20
 >
-> Last updated: 2026-12-02
+> Last updated: 2026-12-03
 
 ## All Prime Ministers
 
