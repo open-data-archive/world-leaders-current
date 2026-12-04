@@ -2,7 +2,7 @@
 
 > Tracking changes in heads of state/government across ASEAN + G20 countries
 >
-> Last updated: 2026-12-03
+> Last updated: 2026-12-04
 
 
 ## 2026 Changes
