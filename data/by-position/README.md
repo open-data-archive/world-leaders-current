@@ -1,6 +1,6 @@
 # Leaders by Position
 
-> Last updated: 2026-12-05
+> Last updated: 2026-12-06
 
 - [Presidents](presidents.md) (23)
 - [Prime Ministers](prime-ministers.md) (17)
