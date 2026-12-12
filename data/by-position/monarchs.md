@@ -2,7 +2,7 @@
 
 > All monarchs across ASEAN + G20
 >
-> Last updated: 2026-12-11
+> Last updated: 2026-12-12
 
 ## All Monarchs
 
