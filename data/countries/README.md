@@ -2,7 +2,7 @@
 
 > All tracked countries with current leaders
 >
-> Last updated: 2026-12-15
+> Last updated: 2026-12-16
 
 ## ASEAN Countries
 
