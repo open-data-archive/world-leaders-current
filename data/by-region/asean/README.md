@@ -2,7 +2,7 @@
 
 > Heads of government and state for ASEAN members
 >
-> Last updated: 2026-12-17
+> Last updated: 2026-12-18
 
 ## Current Leaders
 

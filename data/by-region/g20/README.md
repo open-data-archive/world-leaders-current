@@ -2,7 +2,7 @@
 
 > Heads of government and state for G20 members
 >
-> Last updated: 2026-12-17
+> Last updated: 2026-12-18
 
 ## Current Leaders
 

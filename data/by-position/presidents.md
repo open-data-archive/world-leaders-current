@@ -2,7 +2,7 @@
 
 > All presidents across ASEAN + G20
 >
-> Last updated: 2026-12-17
+> Last updated: 2026-12-18
 
 ## All Presidents
 
