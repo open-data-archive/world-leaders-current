@@ -4,7 +4,7 @@
     "name_en": "Italy",
     "name_local": "Italia"
   },
-  "snapshot_date": "2026-12-18",
+  "snapshot_date": "2026-12-19",
   "data_source": "Wikipedia+Wikidata",
   "positions": {
     "head_of_government": {
@@ -12,7 +12,7 @@
       "title_local": "Presidente del Consiglio dei ministri",
       "current_holder": {
         "name_en": "Giorgia Meloni",
-        "name_local": "Giorgia Meloni",
+        "name_local": null,
         "wikidata_id": "Q451791",
         "since": "2022-10-22",
         "party": "Brothers of Italy",

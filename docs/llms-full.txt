@@ -1,6 +1,6 @@
 # World Leaders Current — Full Summary
 
-> Generated: 2026-12-18
+> Generated: 2026-12-19
 > Source: Wikidata + Wikipedia (CC-BY-SA-4.0)
 > Countries: 30
 
@@ -336,7 +336,7 @@ This file contains a comprehensive summary of all tracked world leaders for AI c
 
 
 ### Prime Minister
-- Name: Giorgia Meloni / Giorgia Meloni
+- Name: Giorgia Meloni
 - Since: 2022-10-22
 - Party: Brothers of Italy
 - Wikipedia: https://en.wikipedia.org/wiki/Giorgia_Meloni

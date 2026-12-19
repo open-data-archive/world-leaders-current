@@ -557,7 +557,7 @@
     {
       "country": "italy",
       "name_en": "Giorgia Meloni",
-      "name_local": "Giorgia Meloni",
+      "name_local": null,
       "wikidata_id": "Q451791",
       "since": "2022-10-22",
       "party": "Brothers of Italy",
