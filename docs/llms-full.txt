@@ -1,6 +1,6 @@
 # World Leaders Current — Full Summary
 
-> Generated: 2026-12-25
+> Generated: 2026-12-26
 > Source: Wikidata + Wikipedia (CC-BY-SA-4.0)
 > Countries: 30
 
@@ -168,7 +168,7 @@ This file contains a comprehensive summary of all tracked world leaders for AI c
 ### Prime Minister
 - Name: Lê Minh Hưng / Lê Minh Hưng
 - Since: 2026-04-07
-
+- Party: Communist Party of Vietnam
 - Wikipedia: https://en.wikipedia.org/wiki/L%C3%AA_Minh_H%C6%B0ng
 
 

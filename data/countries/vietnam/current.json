@@ -4,7 +4,7 @@
     "name_en": "Vietnam",
     "name_local": "Việt Nam"
   },
-  "snapshot_date": "2026-12-25",
+  "snapshot_date": "2026-12-26",
   "data_source": "Wikipedia+Wikidata",
   "positions": {
     "head_of_government": {
@@ -15,8 +15,8 @@
         "name_local": "Lê Minh Hưng",
         "wikidata_id": "Q24254499",
         "since": "2026-04-07",
-        "party": null,
-        "party_local": null,
+        "party": "Communist Party of Vietnam",
+        "party_local": "Đảng Cộng sản Việt Nam",
         "born": "1970-12-11",
         "wikipedia_en": "https://en.wikipedia.org/wiki/L%C3%AA_Minh_H%C6%B0ng",
         "wikipedia_local": "https://vi.wikipedia.org/wiki/L%C3%AA_Minh_H%C6%B0ng"
