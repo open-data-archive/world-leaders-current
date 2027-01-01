@@ -2,7 +2,14 @@
 
 > Tracking changes in heads of state/government across ASEAN + G20 countries
 >
-> Last updated: 2026-12-31
+> Last updated: 2027-01-01
+
+
+## 2027 Changes
+
+
+No changes detected in 2027.
+
 
 
 ## 2026 Changes
@@ -29,13 +36,6 @@ No changes detected in 2025.
 
 
 
-## 2024 Changes
-
-
-No changes detected in 2024.
-
-
-
 
 ## How We Detect Changes
 
@@ -44,7 +44,7 @@ If the incumbent has changed, we log it here and update the affected country pag
 
 ## Data
 
+- [2027.json](./2027.json)
 - [2026.json](./2026.json)
 - [2025.json](./2025.json)
-- [2024.json](./2024.json)
 
